@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kiln &amp; Pour</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- ===== 1. HEADER ===== -->
+    <header class="site-header" id="top">
+      <div class="container header-content">
+        <a class="logo" href="#top">Kiln &amp; Pour</a>
+        <nav id="main-nav" class="main-nav" aria-label="Main navigation">
+          <a href="#gear" class="nav-link">Gear</a>
+          <a href="#how-it-works" class="nav-link">How It Works</a>
+          <a href="#notify" class="nav-link">Notify</a>
+        </nav>
+        <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+          <span class="hamburger-line" aria-hidden="true"></span>
+        </button>
+        <a class="button button-small" href="#gear">Explore the Gear</a>
+      </div>
+    </header>
+
+    <main>
+      <!-- ===== 2. HERO SECTION ===== -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">SMALL-BATCH BREW HARDWARE</p>
+            <h1>Precision pour-over built for daily quiet.</h1>
+            <p class="hero-description">Matte gooseneck kettles and wheel-thrown ceramic drippers engineered for steady flow and clean extraction.</p>
+            <div class="hero-actions">
+              <a class="button" href="#gear">Explore the Gear</a>
+              <a class="text-link" href="#how-it-works">How It Works</a>
+            </div>
+          </div>
+          <figure class="visual-card">
+            <img class="hero-image" src="https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:[STRIPPED 87 bytes]" alt="Matte gooseneck kettle and ceramic dripper for pour-over coffee" loading="lazy">
+            <figcaption>Gooseneck Kettle + Ceramic Dripper</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ===== 3. GEAR SECTION ===== -->
+      <section class="gear-section section-padding" id="gear">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Core Pour-Over Gear</h2>
+            <p>Two essentials designed to pair on the counter without clutter.</p>
+          </div>
+          <div class="gear-grid">
+            <article class="gear-card">
+              <div class="product-mark kettle-mark" aria-hidden="true"></div>
+              <h3>Stagg Matte Kettle</h3>
+              <p>Variable temperature control and a counterbalanced spout for slow, vertical pours.</p>
+              <a class="text-link" href="#notify">View Gear</a>
+            </article>
+            <article class="gear-card">
+              <div class="product-mark dripper-mark" aria-hidden="true"></div>
+              <h3>Kiln Ceramic Dripper</h3>
+              <p>Ribbed stoneware interior that holds heat and keeps drawdown steady.</p>
+              <a class="text-link" href="#notify">View Gear</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 4. HOW IT WORKS SECTION ===== -->
+      <section class="process-section section-padding" id="how-it-works">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Three Steps to a Clean Cup</h2>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <h3>01. Heat to Target</h3>
+              <p>Dial in temperature between 195°F and 205°F for light or medium roasts.</p>
+            </article>
+            <article class="step-card">
+              <h3>02. Bloom &amp; Pour</h3>
+              <p>Wet the bed evenly, pause for 35 seconds, then pour in slow concentric circles.</p>
+            </article>
+            <article class="step-card">
+              <h3>03. Draw Down</h3>
+              <p>Let the bed drain cleanly into your server without stalling or channeling.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===== 5. NOTIFY SECTION ===== -->
+      <section class="notify-section section-padding" id="notify">
+        <div class="container notify-content">
+          <div>
+            <h2>Get Batch Release Notes</h2>
+            <p>Enter your email for small-batch restock alerts and brew guides.</p>
+          </div>
+          <form id="notify-form" novalidate>
+            <label for="email">Email address</label>
+            <div class="form-controls">
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+              <button class="button" type="submit">Notify Me</button>
+            </div>
+            <p class="form-message" data-notify-message aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===== 6. FOOTER ===== -->
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>Kiln &amp; Pour — Small-batch brew hardware.</p>
+        <nav aria-label="Footer navigation">
+          <a href="#gear">Gear</a>
+          <a href="#how-it-works">How It Works</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
